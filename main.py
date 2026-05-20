@@ -38,7 +38,7 @@ def create_docs():
             .replace('xuân tân', 'Xuân Tân')
             .replace('cẩm tân', 'Cẩm Tân')
             .replace('kp', 'KP')
-            + ', phường Hàng Gòn, tỉnh Đồng Nai'
+            + ', phường Hàng Gòn, thành phố Đồng Nai'
         )
 
         # ===== NOIOHIENNAY LOGIC =====
